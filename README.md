@@ -4,7 +4,8 @@ A full-stack MERN + Socket.io web application where peers offer and request skil
 
 ### Screenshots
 
-![SkillSwap Dashboard Overview](./docs/screenshots/dashboard-overview.jpg)
+<img width="1024" height="468" alt="dashboard-matches-activity" src="https://github.com/user-attachments/assets/37197941-7c6f-4ea6-8f02-e6d413819889" />
+
 
 ![SkillSwap Peer Matches and Time-Credit Activity](./docs/screenshots/dashboard-matches-activity.jpg)
 
